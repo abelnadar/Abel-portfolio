@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js"></script>
+
+<style>
+
+/* Navigation */
+
+nav{
+background:#333;
+padding:15px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+justify-content:center;
+}
+
+nav ul li{
+margin:0 20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:18px;
+}
+
+/* HOME SECTION */
+
+#home{
+background-image:url("D:\programming code IT\8.jpg");
+background-size:cover;
+background-position:center;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+}
+
+.home-container{
+display:flex;
+align-items:center;
+justify-content:space-between;
+width:80%;
+}
+
+.home-text{
+max-width:500px;
+}
+
+.home-text h1{
+font-size:40px;
+}
+
+.home-text button{
+padding:10px 20px;
+background:#3498db;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.profile img{
+width:220px;
+height:220px;
+border-radius:50%;
+border:5px solid white;
+object-fit:cover;
+}
+
+/* Sections */
+
+section{
+padding:60px;
+text-align:center;
+}
+
+/* Skills */
+
+.bar{
+width:300px;
+background:#ddd;
+margin:auto;
+height:20px;
+}
+
+.bar div{
+height:20px;
+background:#3498db;
+}
+
+.html{width:90%;}
+.js{width:80%;}
+.jquery{width:75%;}
+
+/* Gallery */
+
+.gallery img{
+width:150px;
+margin:10px;
+cursor:pointer;
+}
+
+.preview img{
+width:400px;
+margin-top:20px;
+border-radius:10px;
+}
+
+/* Contact */
+
+input,textarea{
+width:300px;
+padding:10px;
+margin:10px;
+}
+
+button{
+padding:10px 20px;
+background:#3498db;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+
+<!-- HOME SECTION -->
+
+<section id="home">
+
+<div class="home-container">
+
+<div class="home-text">
+<h1>Welcome to My Portfolio</h1>
+<p>I am Abel Nadar - Web Developer</p>
+<button>View My Work</button>
+</div>
+
+<div class="profile">
+<img src="images/abel.jpg" alt="Profile Photo">
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am a passionate web developer who loves creating websites and solving problems.
+I am Abel Nadar from FYIT. This website shows my home, about, skills, projects and contact details.</p>
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2>My Skills</h2>
+
+<div class="skill">
+<p>HTML/CSS</p>
+<div class="bar"><div class="html"></div></div>
+</div>
+
+<div class="skill">
+<p>JavaScript</p>
+<div class="bar"><div class="js"></div></div>
+</div>
+
+<div class="skill">
+<p>jQuery</p>
+<div class="bar"><div class="jquery"></div></div>
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2>My Projects</h2>
+
+<div class="gallery">
+
+<img src="images/1.jpg" class="project">
+<img src="images/2.jpg" class="project">
+<img src="images/3.jpg" class="project">
+<img src="images/4.jpg" class="project">
+
+</div>
+
+<div class="preview">
+<img id="mainImage" src="images/1.jpg">
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Your Message"></textarea>
+
+<br>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+</body>
+</html>
